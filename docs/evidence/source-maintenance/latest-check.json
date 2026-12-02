@@ -1,17 +1,20 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-15T23:26:34.787Z",
-  "status": "failed",
-  "sourceRange": null,
+  "checkedAt": "2026-12-02T15:40:43.779Z",
+  "status": "unchanged",
+  "sourceRange": [
+    "2026-01-01",
+    "2027-05-06"
+  ],
   "candidateEnd": null,
-  "newDays": null,
-  "editedDays": null,
+  "newDays": 0,
+  "editedDays": 0,
   "issues": [],
-  "failureCode": "source-unreachable",
+  "failureCode": null,
   "robotsAllowed": false,
   "publicationStatus": null,
   "publicationFailure": null,
   "compareUrl": null,
-  "run": "https://github.com/liuxiangdahai/huideng-calendar-trial/actions/runs/43774800477",
+  "run": "https://github.com/liuxiangdahai/huideng-calendar-trial/actions/runs/46917463882",
   "releaseRun": null
 }
